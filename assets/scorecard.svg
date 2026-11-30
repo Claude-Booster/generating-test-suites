@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Scorecard: 37 of 37 tests pass, SkillSpector static scan risk 0 SAFE, 6 eval scenarios">
+  <rect width="900" height="220" fill="#0f172a"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f8fafc">
+    <text x="40" y="48" font-size="22" font-weight="700">generating-test-suites scorecard</text>
+    <rect x="40" y="70" width="250" height="110" rx="10" fill="#14532d"/>
+    <text x="165" y="125" font-size="44" font-weight="700" text-anchor="middle">37 / 37</text>
+    <text x="165" y="156" font-size="15" text-anchor="middle" fill="#bbf7d0">unit tests passing</text>
+    <rect x="325" y="70" width="250" height="110" rx="10" fill="#14532d"/>
+    <text x="450" y="125" font-size="44" font-weight="700" text-anchor="middle">0 / SAFE</text>
+    <text x="450" y="156" font-size="15" text-anchor="middle" fill="#bbf7d0">SkillSpector static risk</text>
+    <rect x="610" y="70" width="250" height="110" rx="10" fill="#1e3a8a"/>
+    <text x="735" y="125" font-size="44" font-weight="700" text-anchor="middle">6</text>
+    <text x="735" y="156" font-size="15" text-anchor="middle" fill="#bfdbfe">eval scenarios</text>
+  </g>
+</svg>

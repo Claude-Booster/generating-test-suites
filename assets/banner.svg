@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Generating Test Suites banner">
+  <rect width="900" height="200" fill="#0f172a"/>
+  <rect x="0" y="0" width="12" height="200" fill="#22c55e"/>
+  <text x="48" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#f8fafc">Generating Test Suites</text>
+  <text x="48" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94a3b8">Contract-derived tests, honest coverage gaps, human-gated writes</text>
+  <text x="48" y="164" font-family="Consolas, monospace" font-size="15" fill="#22c55e">#quality #claude-code #agent-skills #secure-by-default #automation</text>
+  <g transform="translate(760,50)" fill="none" stroke="#22c55e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="90" height="100" rx="8"/>
+    <path d="M20 30 L32 42 L52 18"/>
+    <path d="M20 62 L32 74 L52 50"/>
+    <path d="M62 30 H76 M62 62 H76"/>
+  </g>
+</svg>

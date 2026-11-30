@@ -1,0 +1,158 @@
+{
+  "callables": [
+    {
+      "branches": 1,
+      "callable": "apply_discount",
+      "edge_hints": {
+        "percent": [
+          "zero",
+          "negative",
+          "fractional rounding",
+          "very large",
+          "NaN or infinity if float",
+          "boundary values"
+        ],
+        "price": [
+          "zero",
+          "negative",
+          "fractional rounding",
+          "very large",
+          "NaN or infinity if float",
+          "boundary values"
+        ]
+      },
+      "existing_tests": [
+        "test_inventory.py::test_apply_discount_happy"
+      ],
+      "has_docstring": true,
+      "line": 4,
+      "obligations": 4,
+      "params": [
+        "price: float",
+        "percent: float"
+      ],
+      "raises": [
+        "ValueError"
+      ],
+      "status": "partial"
+    },
+    {
+      "branches": 1,
+      "callable": "chunk",
+      "edge_hints": {
+        "items": [
+          "empty string",
+          "whitespace only",
+          "unicode and emoji",
+          "very long",
+          "embedded newline",
+          "empty collection",
+          "single element",
+          "duplicates",
+          "very large collection",
+          "None element"
+        ],
+        "size": [
+          "zero",
+          "negative",
+          "one",
+          "very large",
+          "boundary at limit",
+          "boundary values"
+        ]
+      },
+      "existing_tests": [],
+      "has_docstring": true,
+      "line": 11,
+      "obligations": 4,
+      "params": [
+        "items: list",
+        "size: int"
+      ],
+      "raises": [
+        "ValueError"
+      ],
+      "status": "uncovered"
+    },
+    {
+      "branches": 0,
+      "callable": "slugify",
+      "edge_hints": {
+        "title": [
+          "empty string",
+          "whitespace only",
+          "unicode and emoji",
+          "very long",
+          "embedded newline",
+          "unicode"
+        ]
+      },
+      "existing_tests": [
+        "test_inventory.py::test_slugify_happy"
+      ],
+      "has_docstring": true,
+      "line": 18,
+      "obligations": 2,
+      "params": [
+        "title: str"
+      ],
+      "raises": [],
+      "status": "partial"
+    },
+    {
+      "branches": 0,
+      "callable": "Stock.__init__",
+      "edge_hints": {
+        "quantity": [
+          "zero",
+          "negative",
+          "one",
+          "very large",
+          "boundary at limit",
+          "boundary values"
+        ]
+      },
+      "existing_tests": [],
+      "has_docstring": false,
+      "line": 30,
+      "obligations": 2,
+      "params": [
+        "quantity: int"
+      ],
+      "raises": [],
+      "status": "uncovered"
+    },
+    {
+      "branches": 1,
+      "callable": "Stock.remove",
+      "edge_hints": {
+        "count": [
+          "zero",
+          "negative",
+          "one",
+          "very large",
+          "boundary at limit",
+          "boundary values"
+        ]
+      },
+      "existing_tests": [],
+      "has_docstring": true,
+      "line": 33,
+      "obligations": 3,
+      "params": [
+        "count: int"
+      ],
+      "raises": [
+        "ValueError"
+      ],
+      "status": "uncovered"
+    }
+  ],
+  "module": "inventory.py",
+  "summary": {
+    "covered": 0,
+    "partial": 2,
+    "uncovered": 3
+  },
+  "warnings": []
+}

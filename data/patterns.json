@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "max_module_bytes": 1000000,
+  "max_test_bytes_total": 5000000,
+  "private_prefix": "_",
+  "param_hints": [
+    {"match": "(?i)^(n|count|num|size|limit|length|len|index|idx|offset|page|qty|quantity)$", "cases": ["zero", "negative", "one", "very large", "boundary at limit"]},
+    {"match": "(?i)(amount|price|total|balance|rate|ratio|percent)", "cases": ["zero", "negative", "fractional rounding", "very large", "NaN or infinity if float"]},
+    {"match": "(?i)(name|text|title|message|string|label|query|s|msg)$", "cases": ["empty string", "whitespace only", "unicode and emoji", "very long", "embedded newline"]},
+    {"match": "(?i)(path|file|filename|dir|directory)", "cases": ["missing path", "empty path", "path traversal segments", "directory instead of file"]},
+    {"match": "(?i)(items|values|rows|records|data|list|seq|entries|lines)$", "cases": ["empty collection", "single element", "duplicates", "very large collection", "None element"]},
+    {"match": "(?i)(date|time|timestamp|when|datetime)", "cases": ["epoch", "leap day", "timezone-naive vs aware", "end of month or year", "future date"]},
+    {"match": "(?i)(email|url|uri|host|id|uuid|key|token)$", "cases": ["malformed value", "empty", "leading or trailing whitespace", "maximum length"]},
+    {"match": "(?i)(callback|handler|fn|func)$", "cases": ["callback raises", "callback returns None"]}
+  ],
+  "annotation_hints": [
+    {"match": "^(int|float|Decimal)$", "cases": ["zero", "negative", "boundary values"]},
+    {"match": "^str$", "cases": ["empty string", "unicode"]},
+    {"match": "^(list|List|Sequence|Iterable|tuple|set|dict|Dict|Mapping)", "cases": ["empty collection", "single element"]},
+    {"match": "^(Optional|.*\\| None$)", "cases": ["None input"]},
+    {"match": "^bool$", "cases": ["both True and False"]}
+  ],
+  "status_labels": {
+    "uncovered": "No existing test references this function.",
+    "partial": "Referenced by tests, but fewer tests than obligations.",
+    "covered": "Referenced by at least as many tests as obligations (a heuristic, not proof)."
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Workflow: scope guard, detect style, gap scan, derive obligations, write tests, self-check, run, report">
+  <rect width="900" height="260" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#0f172a">
+    <rect x="20" y="40" width="190" height="56" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+    <text x="115" y="64">1 Scope guard</text><text x="115" y="82">fail closed</text>
+    <rect x="235" y="40" width="190" height="56" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+    <text x="330" y="64">2 Detect repo style</text><text x="330" y="82">framework, naming</text>
+    <rect x="450" y="40" width="190" height="56" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+    <text x="545" y="64">3 Gap scan (script)</text><text x="545" y="82">read-only, AST</text>
+    <rect x="665" y="40" width="215" height="56" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+    <text x="772" y="64">4 Derive obligations</text><text x="772" y="82">docstring, raise, branch</text>
+    <rect x="20" y="150" width="190" height="56" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <text x="115" y="174">5 Write tests</text><text x="115" y="192">test dir only</text>
+    <rect x="235" y="150" width="190" height="56" rx="8" fill="#fef9c3" stroke="#a16207"/>
+    <text x="330" y="174">6 Self-check</text><text x="330" y="192">real assertion, oracle</text>
+    <rect x="450" y="150" width="190" height="56" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <text x="545" y="174">7 Run tests</text><text x="545" y="192">project command only</text>
+    <rect x="665" y="150" width="215" height="56" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+    <text x="772" y="174">8 Report + human gate</text><text x="772" y="192">gaps, defects, confidence</text>
+  </g>
+  <g stroke="#475569" stroke-width="2" fill="none">
+    <path d="M210 68 H235"/><path d="M425 68 H450"/><path d="M640 68 H665"/>
+    <path d="M772 96 V123 H115 V150"/>
+    <path d="M210 178 H235"/><path d="M425 178 H450"/><path d="M640 178 H665"/>
+  </g>
+</svg>
