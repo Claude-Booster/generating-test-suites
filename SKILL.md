@@ -1,18 +1,16 @@
 ---
 name: generating-test-suites
-description: >-
-  Generates unit and integration tests for a target module from its code and docstrings, covering happy paths, edge cases, and error conditions, and reports coverage gaps. Use when the user asks to write tests, improve coverage, or add missing test cases.
+description: Generates unit and integration tests for a target module from its code and docstrings, covering happy paths, edge cases, and error conditions, and reports coverage gaps. Use when the user asks to write tests, improve coverage, or add missing test cases.
 license: MIT
-allowed-tools: [Read, Write, Edit, Glob, Bash]
+allowed-tools: Read, Write, Edit, Glob, Bash
 metadata:
   version: 0.1.0
   category: Quality Engineering
   maturity: beta
   owner: ACME
   deployment: Local-first
-  tags: [quality, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity]
-compatibility: >-
-  Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
+  tags: "quality, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity"
+compatibility: Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
 ---
 
 # Generating Test Suites

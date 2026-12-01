@@ -16,7 +16,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(ROOT / "scripts"))
 import test_gap_scan  # noqa: E402
 
-EXPECTED_TOOLS = "[Read, Write, Edit, Glob, Bash]"
+EXPECTED_TOOLS = ["Read", "Write", "Edit", "Glob", "Bash"]
 
 
 def run_scan(module, tests_dir):
@@ -297,8 +297,8 @@ class SkillValidator(unittest.TestCase):
         self.fm = m.group(1)
 
     def desc(self):
-        m = re.search(r"description: >-\n((?:  .*\n?)+)", self.fm)
-        return " ".join(line.strip() for line in m.group(1).splitlines())
+        m = re.search(r"(?m)^description: (\S.*)$", self.fm)
+        return m.group(1).strip()
 
     def test_name(self):
         name = re.search(r"^name: (.+)$", self.fm, re.M).group(1)
@@ -324,7 +324,9 @@ class SkillValidator(unittest.TestCase):
         self.assertIn("Use when", d)
 
     def test_allowed_tools_match_spec(self):
-        self.assertIn("allowed-tools: " + EXPECTED_TOOLS, self.fm)
+        m = re.search(r"(?m)^allowed-tools: ([^\[\]\n]+)$", self.fm)
+        self.assertIsNotNone(m)
+        self.assertEqual([t.strip() for t in m.group(1).split(",")], EXPECTED_TOOLS)
         self.assertNotRegex(self.fm, r"allowed-tools:.*[*]")
 
     def test_body_length(self):
