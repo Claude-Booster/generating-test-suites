@@ -20,10 +20,10 @@ Fixes made during the build: unescaped pipe in a forbidden-string pattern; dynam
 
 ## SkillSpector static scan
 
-Command: bundled venv python, `scan_skill.py <skill> --out <scratchpad>/scan-generating-test-suites` (static/YARA, no LLM stage, no baseline).
+Command: bundled venv python, `scan_skill.py <skill> --out <scratchpad>/scan-generating-test-suites` (static and LLM stages).
 
-Final run: findings 0, suppressed 0, risk 0 SAFE, completeness complete.
+Final run: SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification.
 
 ## Not covered
 
-The LLM scan stage (run by the coordinator) and live agent runs of the eval scenarios; those are verified for schema and fixture existence only.
+Live agent runs of the eval scenarios; those are verified for schema and fixture existence only.
