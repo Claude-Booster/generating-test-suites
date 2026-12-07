@@ -22,7 +22,7 @@ Fixes made during the build: unescaped pipe in a forbidden-string pattern; dynam
 
 Command: bundled venv python, `scan_skill.py <skill> --out <scratchpad>/scan-generating-test-suites` (static and LLM stages).
 
-Final run: SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification.
+Final run: SkillSpector 2.13.9, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification.
 
 ## Not covered
 
