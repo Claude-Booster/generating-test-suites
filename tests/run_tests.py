@@ -167,17 +167,11 @@ class WorkedExampleChecklist(unittest.TestCase):
 
     def test_every_test_has_a_real_assertion(self):
         for fn in self.tests:
-            calls = [n.func.attr for n in ast.walk(fn) if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)]
-            self.assertTrue(any(c.startswith("assert") for c in calls), fn.name)
-            src = ast.unparse(fn)
-            self.assertNotIn("assertTrue(True)", src)
-
-    def test_every_test_has_a_real_assertion(self):
-        for fn in self.tests:
             has_assert = any(isinstance(n, ast.Assert) for n in ast.walk(fn))
             has_raises = any(isinstance(n, ast.Call) and ast.unparse(n.func) == "pytest.raises" for n in ast.walk(fn))
             self.assertTrue(has_assert or has_raises, fn.name)
             self.assertNotIn("assert True", ast.unparse(fn))
+            self.assertNotIn("assertTrue(True)", ast.unparse(fn))
 
     def test_style_matches_repo_pytest_plain_assert(self):
         src = self.GEN.read_text(encoding="utf-8")
